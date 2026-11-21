@@ -116,3 +116,4 @@ When a skill reaches its voice step, skip it and give it our wav from `audio/vo/
 - Log every asset you add to `assets/` in `assets/LEDGER.md` with source URL and licence. No source, no use in paid work.
 - YouTube work: vary style per video, add original research or a human angle, disclose realistic synthetic media. See `research/monetization.md`.
 - Keep `research/` facts dated. When a fact changes, update the card and the date.
+- Video ideas are private. Each idea lives in its own `todo/NN-<slug>.md`, and `todo/todo.md` only tracks their order and status. Git ignores everything in `todo/` except `README.md`. Never commit those files, never force-add them, and never copy idea text into tracked files, commit messages or PRs.
