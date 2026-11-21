@@ -134,14 +134,14 @@ The growth plan behind this (which outside skills to add, what each platform rew
 | `templates/project/` | Skeleton for new projects. |
 | `assets/` | Shared media, each file logged in `assets/LEDGER.md` with source and licence. |
 | `business/` | Paid work: leads and clients. Local only, not in git. |
-| `todo/` | What to make next: one file per planned video, in order (`todo/README.md`). Local only, not in git. |
+| `TODO.md` | What to make next, one section per planned video. Local only, not in git. |
 | `channel/<name>/` | One folder per own channel. `channel/renderstand/`: links ([Instagram](https://www.instagram.com/renderstand.studio/), [Facebook](https://www.facebook.com/profile.php?id=61596857427904), [YouTube](https://www.youtube.com/@renderstand.studio)), `profile.md`, `format.md`, `ideas.md`, brand files, posts, the cached outro. Local only, not in git. |
 | `studio/` | Film Studio desktop app (Tauri: Rust in `src-tauri/`, TypeScript UI in `src/`). |
 | `bin/` | `studio.sh` (open the app), `new-project.sh`, `vo.sh` (voice + word timings), `setup-skills.sh`, `clean.sh`. |
 
 ## Not in git
 
-Personal folders (`business/`, `channel/`, `todo/` except its README, `assets/brand/<client>/`) stay local. Rebuildable or heavy files are ignored (see `.gitignore`): `.venv/`, `node_modules/`, all audio and video (`renders/`, `build/`, `audio/`, scene `clip.mp4`), and copies the skills vendor into each scene. Regenerate a film from its `plan.json`, `script.md` and scene sources.
+Personal folders (`business/`, `channel/`, `TODO.md`, `assets/brand/<client>/`) stay local. Rebuildable or heavy files are ignored (see `.gitignore`): `.venv/`, `node_modules/`, all audio and video (`renders/`, `build/`, `audio/`, scene `clip.mp4`), and copies the skills vendor into each scene. Regenerate a film from its `plan.json`, `script.md` and scene sources.
 
 ## Setup
 

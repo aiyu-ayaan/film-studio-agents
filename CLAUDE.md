@@ -12,7 +12,7 @@ Read `research/CLAUDE.md` for the facts behind every rule here: what each skill 
 | `projects/<YYYY-MM-DD>-<slug>/` | One folder per video. Make it with `bin/new-project.sh <slug>`. |
 | `templates/project/` | The skeleton every project starts from. Edit it to change all future projects. |
 | `assets/` | Shared, reusable media (not tied to one channel): `brand/<client>/`, `music/`, `sfx/`, `fonts/`, `footage/`, `images/`. Every file is logged in `assets/LEDGER.md`. |
-| `todo/` | Planned videos, one file each, in order (`todo/README.md`). Pick the next video here. |
+| `TODO.md` | Planned videos, in order, one section each. Pick the next video here. Private: git-ignored, never commit it. |
 | `business/` | Paid work: `leads.md`, `clients/<name>/`. |
 | `channel/<name>/` | One folder per own channel. `channel/renderstand/` = the Renderstand page (Instagram, Facebook, YouTube @renderstand.studio): `profile.md` (links, niche, viewer, peers), `format.md` (45 s reel rules), `ideas.md` (scored backlog), `swipe.md` (outliers, when made), brand (`DESIGN.md`, `tokens.css`, `pixels.js`, logos, banner), `posts/`, `outro/` (the cached outro). Local only, not in git. |
 | `studio/` | Film Studio desktop app (Tauri: Rust `src-tauri/`, TypeScript `src/`). Runs any agent CLI on the pipeline; reads progress from project files; gates via `.studio/gate.json`, handoff via `.studio/handoff.md` (see film-studio "Gates and handoff"). |
@@ -26,12 +26,12 @@ Nothing here lives only in a chat. Before planning, scripting or making a video,
 | Working on | Read first |
 |---|---|
 | Anything for the Renderstand page | `channel/renderstand/profile.md` (links, niche), then `format.md` and `DESIGN.md` in the same folder |
-| "What next?", a new idea, a script | `todo/README.md` (the ordered plan) and the todo file it points to |
+| "What next?", a new idea, a script | `TODO.md` (the ordered plan, one section per video) |
 | A film in progress | `projects/<date>-<slug>/.studio/handoff.md`, then its `plan.json` |
 | Paid work | `business/` |
 | Which skill does what | the registry below; `README.md` "Skills" |
 
-Write back to the same places: new ideas go to `todo/` (one file each, listed in `todo/README.md`), scores and posted results to `channel/<name>/ideas.md`, channel facts (handles, niche, viewer, peers) to `channel/<name>/profile.md`, stage progress to the project's `.studio/handoff.md`. A new channel gets its own `channel/<name>/` with the same files.
+Write back to the same places: new ideas go to `TODO.md` (one section each, listed in its table), scores and posted results to `channel/<name>/ideas.md`, channel facts (handles, niche, viewer, peers) to `channel/<name>/profile.md`, stage progress to the project's `.studio/handoff.md`. A new channel gets its own `channel/<name>/` with the same files.
 
 ## Skill registry (router)
 
