@@ -37,8 +37,7 @@ projects/*
 # personal: own channel, brand files and paid-work records stay local
 business/
 channel/
-# todo: only the README (the order) is tracked; idea files stay local
-todo/*
-!todo/README.md
+# todo: video plans stay local
+todo/
 assets/brand/*
 !assets/brand/.gitkeep
